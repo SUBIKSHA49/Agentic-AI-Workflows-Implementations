@@ -1,0 +1,6 @@
+
+ollama
+requests
+pandas
+pypdf
+reportlab
